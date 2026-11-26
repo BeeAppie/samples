@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
+
+    <!-- A WPF app with BeeAppie's ready-made screens (BeeAppie.Wpf.UI) and BeeAppie.Desktop. Built in code (no XAML), like
+         the Avalonia sample. Windows only to run; it builds anywhere (EnableWindowsTargeting), so solution builds on a Mac
+         still work. Asks for your app's test key when it first opens (or -p:BeeAppieAppKey=bak_test_…, BeeAppieSamples.Shared/Samples.props). -->
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net10.0-windows</TargetFramework>
+        <UseWPF>true</UseWPF>
+        <EnableWindowsTargeting>true</EnableWindowsTargeting>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <Version>1.0.0</Version>
+        <!-- Code only: the Application subclass and Main are in App.cs. -->
+        <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- WPF leaves these out of the implicit usings (System.IO.Path would clash with its Shapes.Path); the shared sample code uses them. -->
+        <Using Include="System.IO" />
+        <Using Include="System.Net.Http" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BeeAppie.Desktop" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Wpf.UI" Version="1.0.1" />
+    </ItemGroup>
+
+</Project>

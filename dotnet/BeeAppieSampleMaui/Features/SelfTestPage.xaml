@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.SelfTestPage"
+                   Title="Self test"
+                   About="Every feature without a page, in turn: the results say which worked. Or just check that the app reaches BeeAppie.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Button Text="Run the self test" Clicked="OnSelfTest" />
+        <Button Text="Check the connection to BeeAppie" Clicked="OnCheckConnection" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- BeeAppie's page background, behind the logo. -->
+    <color name="beeappie_icon_background">#FAF8F3</color>
+</resources>

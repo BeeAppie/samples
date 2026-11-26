@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="BeeAppieSampleAvalonia/BeeAppieSampleAvalonia.csproj" />
+  <Project Path="BeeAppieSampleAvalonia.Android/BeeAppieSampleAvalonia.Android.csproj" />
+  <Project Path="BeeAppieSampleAvalonia.iOS/BeeAppieSampleAvalonia.iOS.csproj" />
+  <Project Path="BeeAppieSampleDesktop/BeeAppieSampleDesktop.csproj" />
+  <Project Path="BeeAppieSampleMaui/BeeAppieSampleMaui.csproj" />
+  <Project Path="BeeAppieSampleMobile/BeeAppieSampleMobile.csproj" />
+  <Project Path="BeeAppieSampleMobileIos/BeeAppieSampleMobileIos.csproj" />
+  <Project Path="BeeAppieSampleUno/BeeAppieSampleUno.csproj" />
+  <Project Path="BeeAppieSampleWpf/BeeAppieSampleWpf.csproj" />
+</Solution>

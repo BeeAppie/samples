@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.AnalyticsPage"
+                   Title="Analytics and errors"
+                   About="Events are sent together, every 30 seconds or when the app goes to the background. Screens and steps form the trail shown with each error. A frozen app is an ANR on Android once closed from the &quot;not responding&quot; dialog, a hang on iOS devices through MetricKit (about a day later).">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Button Text="Track an event" Clicked="OnTrackEvent" />
+        <Button Text="Report a handled error (with a trail)" Clicked="OnReportError" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Send queued events and reports now" Clicked="OnFlush" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Crash the app (sent on next launch)" Clicked="OnCrash" Style="{StaticResource DestructiveButton}" />
+        <Button Text="Freeze the app for a minute" Clicked="OnFreeze" Style="{StaticResource DestructiveButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

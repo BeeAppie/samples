@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:beeappie="clr-namespace:BeeAppie.Maui;assembly=BeeAppie.Maui.UI"
+             x:Class="BeeAppieSampleMaui.MainPage"
+             NavigationPage.HasNavigationBar="False"
+             Title="BeeAppie">
+    <!-- The home page: who the user is, then every feature by group. Each feature has its own page in Features/. -->
+    <Grid RowDefinitions="*,Auto">
+        <ScrollView>
+            <VerticalStackLayout Padding="16,16,16,24" Spacing="12">
+                <HorizontalStackLayout Spacing="12" Margin="4,8,0,4">
+                    <Image Source="beeappie_logo.png" WidthRequest="40" HeightRequest="40" />
+                    <VerticalStackLayout VerticalOptions="Center">
+                        <Label Text="BeeAppie" FontSize="22" FontFamily="OpenSansSemibold" TextColor="{StaticResource Ink}" />
+                        <Label Text=".NET MAUI sample" FontSize="13" TextColor="{StaticResource Muted}" />
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+
+                <Border Style="{StaticResource Card}">
+                    <VerticalStackLayout Style="{StaticResource CardContent}">
+                        <!-- Remote config: values the dashboard changes without a new release. -->
+                        <Label x:Name="WelcomeLabel" FontSize="16" FontFamily="OpenSansSemibold" TextColor="{StaticResource Ink}" />
+                        <Label x:Name="StatusLabel" Text="Connecting…" FontSize="13" TextColor="{StaticResource Muted}" />
+                        <!-- The app's status: maintenance, or an update to install. -->
+                        <Border x:Name="StatusBanner" IsVisible="False" Padding="12" StrokeThickness="0" StrokeShape="RoundRectangle 8" BackgroundColor="#FFF4D6">
+                            <Label x:Name="StatusBannerLabel" TextColor="#5C3D00" />
+                        </Border>
+                        <!-- Suspended from the dashboard (Users): nothing works for the user until it ends, so the app says why. -->
+                        <Border x:Name="SuspendedBanner" IsVisible="False" Padding="12" StrokeThickness="0" StrokeShape="RoundRectangle 8" BackgroundColor="#FDE2E1">
+                            <Label x:Name="SuspendedLabel" TextColor="#7A1A14" />
+                        </Border>
+                        <!-- Which app key the sample uses, in case you don't remember; a pasted one can be swapped. -->
+                        <Label x:Name="KeyLabel" FontSize="12" TextColor="{StaticResource Muted}" />
+                        <Button x:Name="ChangeKeyButton" IsVisible="False" HorizontalOptions="Start" Style="{StaticResource SecondaryButton}"
+                                Padding="12,6" MinimumHeightRequest="32" FontSize="13" Clicked="OnChangeKey" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Filled from Features in MainPage.xaml.cs. -->
+                <VerticalStackLayout x:Name="FeatureList" Spacing="8" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- A banner at the bottom, as where an ad banner would go. -->
+        <beeappie:PromoBannerView Grid.Row="1" />
+    </Grid>
+</ContentPage>

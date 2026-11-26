@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.LeaderboardsPage"
+                   Title="Leaderboards and achievements"
+                   About="Scores come from your app&apos;s code: this submits a random score to &quot;high-score&quot;, unlocks &quot;First score&quot; and moves &quot;Five games&quot; along (all created by Setup › Add the sample&apos;s content to Test, in the dashboard).">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Button Text="Submit a random score" Clicked="OnSubmitScore" />
+        <Button Text="Remove my lowest score" Clicked="OnRemoveScore" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Leaderboards" Clicked="OnOpenRankings" Style="{StaticResource SecondaryButton}" />
+        <Button Text="High score leaderboard" Clicked="OnOpenHighScore" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Achievements" Clicked="OnOpenAchievements" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

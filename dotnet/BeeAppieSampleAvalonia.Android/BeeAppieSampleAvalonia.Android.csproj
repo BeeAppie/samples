@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
+
+    <!-- The Avalonia sample on Android, with BeeAppie.Mobile: the same app as BeeAppieSampleAvalonia (App.cs, MainView.cs, KeyView.cs, FeaturePageView.cs, SampleViews.cs). -->
+    <PropertyGroup>
+        <TargetFramework>net10.0-android</TargetFramework>
+        <SupportedOSPlatformVersion>23</SupportedOSPlatformVersion>
+        <OutputType>Exe</OutputType>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <ApplicationId>com.beeappie.sample.avalonia</ApplicationId>
+        <ApplicationVersion>1</ApplicationVersion>
+        <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Avalonia's controls, not Android's: the shared views name Button, Application… -->
+        <Using Remove="Android.App" />
+        <Using Remove="Android.Widget" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="..\BeeAppieSampleAvalonia\App.cs" Link="Shared\App.cs" />
+        <Compile Include="..\BeeAppieSampleAvalonia\MainView.cs" Link="Shared\MainView.cs" />
+        <Compile Include="..\BeeAppieSampleAvalonia\KeyView.cs" Link="Shared\KeyView.cs" />
+        <Compile Include="..\BeeAppieSampleAvalonia\FeaturePageView.cs" Link="Shared\FeaturePageView.cs" />
+        <Compile Include="..\BeeAppieSampleAvalonia\SampleViews.cs" Link="Shared\SampleViews.cs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia.Android" Version="12.1.6" />
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.6" />
+        <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.6" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BeeAppie.Mobile" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Avalonia.UI" Version="1.0.1" />
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Your app's test key built in: BEEAPPIE_APP_KEY=bak_test_… in the target's build settings or on the xcodebuild line (empty: pasted at the first launch). -->
+	<key>BeeAppieAppKey</key>
+	<string>$(BEEAPPIE_APP_KEY)</string>
+</dict>
+</plist>

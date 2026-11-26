@@ -1,0 +1,25 @@
+# Build output and IDE files of every sample.
+.DS_Store
+bin/
+obj/
+*.user
+.vs/
+.idea/
+.vscode/
+node_modules/
+Pods/
+build/
+.dart_tool/
+.gradle/
+.kotlin/
+local.properties
+xcuserdata/
+DerivedData/
+unity/Library/
+unity/Temp/
+unity/Logs/
+unity/UserSettings/
+unity/Builds/
+unity/*.csproj
+unity/*.sln
+unity/*.slnx

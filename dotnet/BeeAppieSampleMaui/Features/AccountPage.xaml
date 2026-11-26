@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.AccountPage"
+                   Title="Account"
+                   About="Users start anonymous on each device. Sign in with the same player name on another device or simulator (iOS or Android): both share scores, chats and votes.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Label x:Name="StatusLabel" FontSize="13" TextColor="{StaticResource Ink}" />
+        <Entry x:Name="PlayerEntry" Placeholder="Player name, e.g. alice" Text="alice" />
+        <Button Text="Sign in as this test player" Clicked="OnSignInTestPlayer" />
+        <Button x:Name="AppleButton" Text="Sign in with Apple" Clicked="OnSignInWithApple" Style="{StaticResource SecondaryButton}" IsVisible="False" />
+        <Button Text="Sign out" Clicked="OnSignOut" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Link the player above as a second account" Clicked="OnLinkAccount" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Unlink the newest account" Clicked="OnUnlinkAccount" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Set user properties (plan, level)" Clicked="OnSetProperties" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

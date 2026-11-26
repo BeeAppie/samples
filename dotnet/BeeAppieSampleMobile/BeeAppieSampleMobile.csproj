@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- A plain .NET for Android app on BeeAppie.Mobile: what Avalonia and Uno apps run on under their UI. Its self test runs
+       every call at launch (-p:BeeAppieSelfTest=true); its log lines start with [BeeAppieSample]. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>23</SupportedOSPlatformVersion>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationId>com.beeappie.samplemobile</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <RuntimeIdentifier>android-arm64</RuntimeIdentifier>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BeeAppie.Mobile" Version="1.0.1" />
+    <!-- Push: without a Firebase project's google-services.json there is no token, but the permission is still asked. -->
+    <PackageReference Include="BeeAppie.Mobile.Push" Version="1.0.1" />
+  </ItemGroup>
+    <!-- The self test and settings the .NET samples share. -->
+    <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
+
+</Project>

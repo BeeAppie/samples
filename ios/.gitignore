@@ -1,0 +1,5 @@
+xcuserdata/
+build/
+DerivedData/
+.swiftpm/
+*.xcworkspace/xcuserdata/

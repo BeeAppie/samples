@@ -1,0 +1,22 @@
+<Project>
+    <!--
+      Shared by the .NET samples: their feature pages (Features/), self test and settings. What the build can ask them to do
+      (SampleSettings.cs): dotnet build -p:BeeAppieAppKey=bak_test_… builds your app's test key in (otherwise the sample asks
+      for it when it first opens), -p:BeeAppieSelfTest=true runs the self test at launch, -p:BeeAppieCrash=true crashes after
+      it (run the app again to send the report).
+      Release builds upload the sample's .dll/.pdb files, as an app's build does, with your app's upload key:
+      BEEAPPIE_UPLOAD_KEY=bu_… dotnet build -c Release
+    -->
+    <PropertyGroup>
+        <!-- Only what the build was given: BeeAppie.Core's build step fills BeeAppieApiUrl for uploads. -->
+        <_BeeAppieSampleApiUrl>$(BeeAppieApiUrl)</_BeeAppieSampleApiUrl>
+    </PropertyGroup>
+    <ItemGroup>
+        <Compile Include="$(MSBuildThisFileDirectory)*.cs" Link="Shared\%(Filename)%(Extension)" />
+        <Compile Include="$(MSBuildThisFileDirectory)Features\*.cs" Link="Shared\Features\%(Filename)%(Extension)" />
+        <AssemblyMetadata Include="BeeAppieAppKey" Value="$(BeeAppieAppKey)" />
+        <AssemblyMetadata Include="BeeAppieSelfTest" Value="$(BeeAppieSelfTest)" />
+        <AssemblyMetadata Include="BeeAppieCrash" Value="$(BeeAppieCrash)" />
+        <AssemblyMetadata Include="BeeAppieApiUrl" Value="$(_BeeAppieSampleApiUrl)" />
+    </ItemGroup>
+</Project>

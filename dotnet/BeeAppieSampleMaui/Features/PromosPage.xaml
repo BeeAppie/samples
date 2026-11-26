@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   xmlns:beeappie="clr-namespace:BeeAppie.Maui;assembly=BeeAppie.Maui.UI"
+                   x:Class="BeeAppieSampleMaui.PromosPage"
+                   Title="Promos"
+                   About="Your company&apos;s other apps, once their promo is approved in the dashboard (App › Promos). The card takes no space when there is nothing to show; a fullscreen shows at most every few minutes, never on the first launch.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <beeappie:PromoCardView HorizontalOptions="Center" NoPromo="OnNoPromo" />
+        <Button Text="Show a fullscreen promo" Clicked="OnFullscreenPromo" />
+        <Button Text="A page with a promo banner" Clicked="OnOpenPromoBanner" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

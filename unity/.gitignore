@@ -1,0 +1,13 @@
+# Unity makes these again when the project opens.
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/obj/
+/Build/
+/Builds/
+*.csproj
+*.sln
+*.slnx
+/.vscode/
+/.idea/

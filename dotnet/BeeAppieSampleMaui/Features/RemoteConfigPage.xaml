@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.RemoteConfigPage"
+                   Title="Remote config and entitlements"
+                   About="Values and flags change from the dashboard without a new release. Entitlements unlock paid features: store purchases, or grants made in the dashboard.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Label x:Name="ConfigLabel" FontSize="13" TextColor="{StaticResource Ink}" />
+        <Button Text="Refresh the config now" Clicked="OnRefreshConfig" />
+        <Button Text="Check my entitlements" Clicked="OnEntitlements" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

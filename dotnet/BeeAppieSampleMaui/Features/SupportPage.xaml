@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.SupportPage"
+                   Title="Support and feedback"
+                   About="Ready-made support chat and feedback, or the client API under them: start a conversation with a message and a screenshot, rename it, close it.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Button Text="Support chat" Clicked="OnOpenChat" />
+        <Button Text="Send feedback" Clicked="OnSendFeedback" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Report a problem with a screenshot" Clicked="OnReportProblem" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Rename and close my latest conversation" Clicked="OnCloseLatest" Style="{StaticResource SecondaryButton}" />
+        <Button Text="Test the real-time connection" Clicked="OnRealTimeChat" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

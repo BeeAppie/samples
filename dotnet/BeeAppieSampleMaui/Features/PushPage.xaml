@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:FeaturePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                   xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                   xmlns:local="clr-namespace:BeeAppieSampleMaui"
+                   x:Class="BeeAppieSampleMaui.PushPage"
+                   Title="Push notifications"
+                   About="Replies in support chat are pushed automatically; send your own from the dashboard. Tapping one opens the right page.">
+    <VerticalStackLayout Style="{StaticResource CardContent}">
+        <Button Text="Allow notifications" Clicked="OnAllowNotifications" />
+        <Button Text="Turn notifications off / on" Clicked="OnTogglePush" Style="{StaticResource SecondaryButton}" />
+    </VerticalStackLayout>
+</local:FeaturePage>

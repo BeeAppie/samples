@@ -1,0 +1,33 @@
+<Project Sdk="Uno.Sdk/7.0.22">
+    <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
+
+    <!-- An Uno Platform app with BeeAppie's ready-made screens (BeeAppie.Uno.UI): on the desktop with BeeAppie.Desktop, on
+         Android and iOS with BeeAppie.Mobile. Built in code (no XAML). Asks for your app's test key when it first opens
+         (or -p:BeeAppieAppKey=bak_test_…, BeeAppieSamples.Shared/Samples.props). -->
+    <PropertyGroup>
+        <TargetFrameworks>net10.0-desktop;net10.0-android;net10.0-ios</TargetFrameworks>
+        <OutputType>Exe</OutputType>
+        <UnoSingleProject>true</UnoSingleProject>
+        <ApplicationTitle>BA sample Uno</ApplicationTitle>
+        <ApplicationId>com.beeappie.sample.uno</ApplicationId>
+        <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+        <ApplicationVersion>1</ApplicationVersion>
+        <UnoFeatures>SkiaRenderer;</UnoFeatures>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="BeeAppie.Uno.UI" Version="1.0.1" />
+        <!-- Uno 7 draws with SkiaSharp 4. -->
+        <PackageReference Include="SkiaSharp" Version="4.156.0" />
+    </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-android' Or '$(TargetFramework)' == 'net10.0-ios'">
+        <PackageReference Include="BeeAppie.Mobile" Version="1.0.1" />
+    </ItemGroup>
+    <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-desktop'">
+        <PackageReference Include="BeeAppie.Desktop" Version="1.0.1" />
+    </ItemGroup>
+
+</Project>
