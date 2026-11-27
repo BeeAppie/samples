@@ -11,7 +11,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="BeeAppie.Desktop" Version="1.0.2" />
+        <PackageReference Include="BeeAppie.Desktop" Version="1.0.3" />
     </ItemGroup>
 
     <!-- The self test and settings the .NET samples share. -->

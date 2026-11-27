@@ -14,8 +14,8 @@
     <TrimMode Condition="'$(Configuration)' == 'Release'">full</TrimMode>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="BeeAppie.Mobile" Version="1.0.2" />
-    <PackageReference Include="BeeAppie.Mobile.Push" Version="1.0.2" />
+    <PackageReference Include="BeeAppie.Mobile" Version="1.0.3" />
+    <PackageReference Include="BeeAppie.Mobile.Push" Version="1.0.3" />
   </ItemGroup>
     <!-- The self test and settings the .NET samples share. -->
     <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
