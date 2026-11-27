@@ -19,15 +19,15 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="BeeAppie.Uno.UI" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Uno.UI" Version="1.0.2" />
         <!-- Uno 7 draws with SkiaSharp 4. -->
         <PackageReference Include="SkiaSharp" Version="4.156.0" />
     </ItemGroup>
     <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-android' Or '$(TargetFramework)' == 'net10.0-ios'">
-        <PackageReference Include="BeeAppie.Mobile" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Mobile" Version="1.0.2" />
     </ItemGroup>
     <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-desktop'">
-        <PackageReference Include="BeeAppie.Desktop" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Desktop" Version="1.0.2" />
     </ItemGroup>
 
 </Project>

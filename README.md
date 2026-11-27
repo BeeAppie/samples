@@ -6,7 +6,7 @@ own. Every sample has the same pages, one per feature, each showing the code it 
 
 | Folder | Platform | SDK |
 | --- | --- | --- |
-| [`dotnet`](dotnet) | .NET MAUI, Avalonia, Uno Platform, WPF, .NET for Android and iOS, console | [NuGet](https://www.nuget.org/packages?q=BeeAppie) 1.0.1 |
+| [`dotnet`](dotnet) | .NET MAUI, Avalonia, Uno Platform, WPF, .NET for Android and iOS, console | [NuGet](https://www.nuget.org/packages?q=BeeAppie) 1.0.2 |
 | [`android`](android) | Android (Kotlin, Jetpack Compose) | `com.beeappie:beeappie` 1.0.0 on maven.beeappie.com |
 | [`ios`](ios) | iOS and macOS (SwiftUI) | [beeappie-ios](https://github.com/beeappie/beeappie-ios) 1.0.0 |
 | [`flutter`](flutter) | Flutter | [beeappie_flutter](https://pub.dev/packages/beeappie_flutter) 1.0.0 |

@@ -1,6 +1,6 @@
 # BeeAppie .NET samples
 
-All of them share their feature pages and self test (`BeeAppieSamples.Shared`) and use the BeeAppie packages 1.0.1 from nuget.org.
+All of them share their feature pages and self test (`BeeAppieSamples.Shared`) and use the BeeAppie packages 1.0.2 from nuget.org.
 
 | Project | What it is | Run it |
 | --- | --- | --- |

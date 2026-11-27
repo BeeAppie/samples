@@ -19,8 +19,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="BeeAppie.Desktop" Version="1.0.1" />
-        <PackageReference Include="BeeAppie.Avalonia.UI" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Desktop" Version="1.0.2" />
+        <PackageReference Include="BeeAppie.Avalonia.UI" Version="1.0.2" />
     </ItemGroup>
 
 </Project>

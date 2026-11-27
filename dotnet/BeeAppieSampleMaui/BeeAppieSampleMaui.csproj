@@ -68,10 +68,10 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="BeeAppie.Maui.UI" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Maui.UI" Version="1.0.2" />
         <!-- Push: without a Firebase project's google-services.json (build action GoogleServicesJson) there is no token, and
              BeeAppie logs why; the permission and the handling of a tapped notification still work. -->
-        <PackageReference Include="BeeAppie.Maui.Push" Version="1.0.1" />
+        <PackageReference Include="BeeAppie.Maui.Push" Version="1.0.2" />
     </ItemGroup>
 
     <!-- The self test and settings the .NET samples share. -->

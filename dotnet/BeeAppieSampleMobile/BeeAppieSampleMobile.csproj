@@ -13,9 +13,9 @@
     <RuntimeIdentifier>android-arm64</RuntimeIdentifier>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="BeeAppie.Mobile" Version="1.0.1" />
+    <PackageReference Include="BeeAppie.Mobile" Version="1.0.2" />
     <!-- Push: without a Firebase project's google-services.json there is no token, but the permission is still asked. -->
-    <PackageReference Include="BeeAppie.Mobile.Push" Version="1.0.1" />
+    <PackageReference Include="BeeAppie.Mobile.Push" Version="1.0.2" />
   </ItemGroup>
     <!-- The self test and settings the .NET samples share. -->
     <Import Project="..\BeeAppieSamples.Shared\Samples.props" />
